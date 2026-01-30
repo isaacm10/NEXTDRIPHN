@@ -1,0 +1,73 @@
+
+
+.contacto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+  background: #f9f9f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.info-contacto, .redes-sociales {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+
+h2, h3 {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.datos div {
+  margin: 0.5rem 0;
+}
+
+.acciones, .redes-sociales ul {
+  margin-top: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-right: 1rem;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: #333;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #555;
+}
+
+.btn.whatsapp {
+  background: #25D366;
+}
+
+.btn.whatsapp:hover {
+  background: #1DA851;
+}
+
+.redes-sociales ul {
+  list-style: none;
+  padding: 0;
+}
+
+.redes-sociales ul li {
+  margin: 0.5rem 0;
+}
+
+.redes-sociales ul a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.redes-sociales ul a:hover {
+  text-decoration: underline;
+}
